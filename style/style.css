@@ -1,0 +1,194 @@
+/* Universal */
+
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Open Sans", sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* common part */
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.common-btn {
+  background: #FD6E0A;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 7px;
+  border: white;
+  cursor: pointer;
+}
+
+.outline-btn {
+  background: white;
+  font-size: 20px;
+  font-weight: bold;
+  color: #FD6E0A;
+  padding: 12px 18px;
+  border-radius: 7px;
+  border: 2px solid #FD6E0A;
+  cursor: pointer;
+}
+
+
+/* NavBar */
+
+header {
+  background: #ffffff;
+}
+
+.logo {
+  font-weight: bolder;
+  font-size: 32px;
+}
+
+.logo-r {
+  color: #FD6E0A
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+}
+
+ul li a {
+  text-decoration: none;
+}
+
+
+/* Hero section */
+.hero-parent {
+  background: #FFF8F3;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  font-weight: bolder;
+  color: #111827;
+}
+
+.hero-left-p1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1F2937;
+  margin-bottom: 12px;
+}
+
+.hero-left-p2 {
+  font-size: 18px;
+  color: #374151;
+  margin-top: 20px;
+}
+
+
+.hero-left-btn {
+  margin-top: 25px;
+}
+
+/* .hero-img {
+  background-image: url(/images/header_bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+} */
+
+
+
+/* About Section */
+
+.about-parent {
+  background: #FFF8F3;
+  margin: 70px auto;
+  border-radius: 10px;
+  padding: 100px;
+  text-align: center;
+}
+
+.about-parent-h2 {
+  font-weight: bold;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.about-parent p {
+  font-size: 18px;
+  color: #374151;
+}
+
+.about-sub {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+
+
+/* what I do Section */
+
+.what-i-do-text {
+  text-align: center;
+  margin-bottom: 25px;
+  margin: 60px auto;
+}
+
+.what-i-do-parent h2 {
+  font-weight: bold;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.what-i-do-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.what-i-do-box img {
+  margin-bottom: 15px;
+}
+
+.what-i-do-box h4 {
+  margin-bottom: 15px;
+}
+
+.what-i-do-box p {
+  font-size: 18px;
+  color: #374151;
+}
+
+.what-i-do-box-1 {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.what-i-do-box-card {
+  padding: 30px;
+  border-radius: 10px;
+}
